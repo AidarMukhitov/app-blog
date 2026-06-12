@@ -24,11 +24,9 @@
 ## Быстрый старт
 
 ### 1. Клонирование репозитория
-
 git clone https://github.com/AidarMukhitov/app-blog.git
 cd app-blog
 2. Установка зависимостей
-bash
 composer install
 3. Настройка окружения
 bash
