@@ -23,10 +23,12 @@
 
 ## Быстрый старт
 
-### 1. Клонирование репозитория
+1. Клонирование репозитория
+bash
 git clone https://github.com/AidarMukhitov/app-blog.git
 cd app-blog
 2. Установка зависимостей
+bash
 composer install
 3. Настройка окружения
 bash
@@ -35,14 +37,9 @@ php artisan key:generate
 4. Запуск миграций и сидера
 bash
 php artisan migrate:fresh --seed
-База данных SQLite создастся автоматически. Сидер создаст:
-
-5 категорий
-
-25-50 статей
-
-50-100 комментариев
+База данных SQLite создастся автоматически. Сидер создаст: 5 категорий, 25-50 статей, 50-100 комментариев.
 
 5. Запуск сервера
+bash
 php artisan serve
 Откройте в браузере: http://localhost:8000
