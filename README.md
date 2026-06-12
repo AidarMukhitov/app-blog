@@ -22,6 +22,7 @@
 
 ## Быстрый старт
 
+```bash
 git clone https://github.com/AidarMukhitov/app-blog.git
 cd app-blog
 composer install
@@ -29,5 +30,6 @@ cp .env.example .env
 php artisan key:generate
 php artisan migrate:fresh --seed
 php artisan serve
+```
 
 ## Откройте в браузере: http://localhost:8000
