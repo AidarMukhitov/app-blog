@@ -24,12 +24,9 @@
 ## Быстрый старт
 
 ### 1. Клонирование репозитория
-
-```bash
 git clone https://github.com/AidarMukhitov/app-blog.git
 cd app-blog
 2. Установка зависимостей
-bash
 composer install
 3. Настройка окружения
 bash
@@ -47,6 +44,5 @@ php artisan migrate:fresh --seed
 50-100 комментариев
 
 5. Запуск сервера
-bash
 php artisan serve
 Откройте в браузере: http://localhost:8000
