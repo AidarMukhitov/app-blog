@@ -25,7 +25,6 @@
 
 ### 1. Клонирование репозитория
 
-```bash
 git clone https://github.com/AidarMukhitov/app-blog.git
 cd app-blog
 2. Установка зависимостей
